@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fullpage Shot</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>fullpage shot</h1>
+    </header>
+
+    <main>
+      <button id="capture" type="button">capture</button>
+
+      <div id="progress" class="progress" hidden>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="progress-meta">
+          <span id="progress-label">capturing</span>
+          <span id="progress-count">0/0</span>
+        </div>
+      </div>
+
+      <p id="status" aria-live="polite"></p>
+    </main>
+
+    <footer>
+      <span>v1.0.0</span>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

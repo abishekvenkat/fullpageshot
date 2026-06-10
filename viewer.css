@@ -1,0 +1,131 @@
+:root {
+  --bg: #f6f6f6;
+  --panel: #ffffff;
+  --fg: #111111;
+  --muted: #6b6b6b;
+  --line: #111111;
+  --accent: #111111;
+  --accent-fg: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e0e0e;
+    --panel: #161616;
+    --fg: #f2f2f2;
+    --muted: #9a9a9a;
+    --line: #f2f2f2;
+    --accent: #f2f2f2;
+    --accent-fg: #0e0e0e;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", ui-monospace,
+    monospace;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+
+header .title {
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
+}
+
+header .meta {
+  font-size: 11px;
+  color: var(--muted);
+  max-width: 60%;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.bar .left {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.bar .right {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  padding: 6px 10px;
+  cursor: pointer;
+  text-transform: lowercase;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+button:not(:disabled):hover {
+  opacity: 0.9;
+}
+
+main {
+  padding: 20px;
+}
+
+.status {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 40px 0;
+  text-align: center;
+}
+
+#preview-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+#preview {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #ffffff;
+}
+
+.muted {
+  color: var(--muted);
+}

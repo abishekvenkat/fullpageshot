@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>fullpage shot — preview</title>
+    <link rel="stylesheet" href="viewer.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title">fullpage shot</div>
+      <div class="meta" id="meta"></div>
+    </header>
+
+    <section class="bar">
+      <div class="left">
+        <span id="dims" class="muted">measuring...</span>
+      </div>
+      <div class="right">
+        <button id="download-png" type="button" disabled>download png</button>
+        <button id="download-pdf" type="button" disabled>download pdf</button>
+      </div>
+    </section>
+
+    <main>
+      <div id="status" class="status">stitching...</div>
+      <div id="preview-wrap" hidden>
+        <img id="preview" alt="full page capture" />
+      </div>
+    </main>
+
+    <script src="pdf.js"></script>
+    <script src="viewer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+:root {
+  --bg: #ffffff;
+  --fg: #111111;
+  --muted: #6b6b6b;
+  --line: #111111;
+  --accent: #111111;
+  --accent-fg: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e0e0e;
+    --fg: #f2f2f2;
+    --muted: #9a9a9a;
+    --line: #f2f2f2;
+    --accent: #f2f2f2;
+    --accent-fg: #0e0e0e;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", ui-monospace,
+    monospace;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  width: 260px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 14px 10px;
+  gap: 12px;
+}
+
+header h1 {
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  margin: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  text-transform: lowercase;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.progress {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.progress-track {
+  height: 8px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  transition: width 140ms linear;
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
+}
+
+button {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  padding: 8px 10px;
+  cursor: pointer;
+  text-transform: lowercase;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#status {
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted);
+  min-height: 14px;
+  white-space: pre-wrap;
+}
+
+footer {
+  font-size: 10px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 6px;
+  text-align: right;
+}
